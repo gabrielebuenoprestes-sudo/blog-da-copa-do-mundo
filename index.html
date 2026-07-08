@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almanaque Premium da Copa do Mundo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">⚽ <span>MUNDO</span>COPA</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#sobre">História</a></li>
+                <li><a href="#ranking">Campeões</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">O Maior Espetáculo da Terra</span>
+            <h1>A História das Copas</h1>
+            <p>Explore as lendas, os recordes e a paixão que movem o planeta a cada quatro anos.</p>
+            <a href="#ranking" class="btn-primary">Ver Campeões</a>
+        </div>
+    </section>
+
+    <div class="container">
+        
+        <section id="sobre" class="section-grid">
+            <div class="info-card">
+                <h2>🏆 Desde 1930</h2>
+                <p>Idealizada por Jules Rimet, a Copa do Mundo transcendeu o esporte. O torneio não apenas consagra os maiores atletas da história, mas também une culturas e para nações inteiras em frente às telas.</p>
+            </div>
+        </section>
+
+        <section id="ranking" class="interactive-section">
+            <div class="section-header">
+                <h2>Os Gigantes do Futebol</h2>
+                <p>Clique nas seleções para revelar o ano de suas maiores glórias mundiais.</p>
+            </div>
+
+            <div class="teams-grid">
+                <div class="team-card" data-titles="1958, 1962, 1970, 1994, 2002">
+                    <span class="flag">🇧🇷</span>
+                    <h3>Brasil</h3>
+                    <p class="title-count">5 Títulos</p>
+                </div>
+                <div class="team-card" data-titles="1934, 1938, 1982, 2006">
+                    <span class="flag">🇮🇹</span>
+                    <h3>Itália</h3>
+                    <p class="title-count">4 Títulos</p>
+                </div>
+                <div class="team-card" data-titles="1954, 1974, 1990, 2014">
+                    <span class="flag">🇩🇪</span>
+                    <h3>Alemanha</h3>
+                    <p class="title-count">4 Títulos</p>
+                </div>
+                <div class="team-card" data-titles="1978, 1986, 2022">
+                    <span class="flag">🇦🇷</span>
+                    <h3>Argentina</h3>
+                    <p class="title-count">3 Títulos</p>
+                </div>
+            </div>
+
+            <div id="years-panel" class="years-panel hidden">
+                <p>Anos das conquistas: <strong id="years-list"></strong></p>
+            </div>
+        </section>
+
+        <section id="curiosidades" class="info-card">
+            <h2>⚡ Você Sabia?</h2>
+            <div class="quiz-box">
+                <p id="fact-text">O maior artilheiro da história das Copas do Mundo é o alemão Miroslav Klose, com 16 gols marcados.</p>
+                <button id="next-fact-btn">Próxima Curiosidade ➔</button>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Almanaque da Copa do Mundo. Desenvolvido com HTML, CSS e JavaScript.</p>
+            <p class="subtext">Dados históricos oficiais da FIFA.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
